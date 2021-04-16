@@ -1,2 +1,2 @@
 # Maze Searching
-* Aim
+* [Searching The Maze](Searching The Maze)
